@@ -1,0 +1,11 @@
+python main_qrecc.py \
+    --dataset_path ../qrecc/qrecc_test_sample1000.json \ \
+    --retriever_port 9200 \
+    --model_name_or_path /home/intern/agentic-rag/SeaKR/model/Llama-2-7b-chat-hf \
+    --served_model_name Llama-2-7b-chat-hf \
+    --save_dir outputs/qrecc_llama2_test \
+    --max_reasoning_steps 7 \
+    --max_samples 500 \
+    --max_docs 5 \
+    --eigen_threshold -6.0 \
+    --selected_intermediate_layer 16
